@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boka - Comfort Hotell</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">
+        <img src="bilder/logga.png" alt="Hotell logga">
+    </div>
+
+    <div class="header-image">
+        <img src="bilder/hotellheader.webp" alt="Hotell">
+    </div>
+</header>
+
+<!-- Navmeny -->
+<nav>
+    <ul>
+        <li><a href="index.html">Hem</a></li>
+        <li><a href="boka.html">Boka</a></li>
+        <li><a href="kontakta.html">Kontakta</a></li>
+        <li><a href="information.html">Information</a></li>
+    </ul>
+</nav>
+
+<!-- Bokningsdelen -->
+<form class="booking-container">
+
+
+    <div class="form">
+        <label>Namn:</label>
+        <input type="text" required>
+
+        <label>Adress:</label>
+        <input type="text" required>
+
+        <label>Telefonnummer:</label>
+        <input type="tel" required>
+
+        <label>Antal gäster (max: 4):</label>
+        <input type="number" min="1" max="4" required>
+    </div>
+
+    <!-- KALENDER -->
+    <div class="date-box">
+        <h3>Datum:</h3>
+        <input type="date" required>
+    </div>
+
+    <!-- BILD  -->
+    <div class="room-image">
+        <img src="bilder/hotellrum.webp" alt="Hotellrum">
+    </div>
+
+    <!-- TEXT + KNAPP -->
+    <div class="info-text">
+        <p>
+            Vänligen fyll i dina kontaktuppgifter för att boka detta hotellrum
+        </p>
+        <button type="submit">Boka nu</button>
+    </div>
+
+</form>
+
+<!-- FOOTER -->
+<footer>
+    <p>Copyright - Comfort Hotell | Strandvägen 123, 12345 Havsstan | Telefon: 0123-123456</p>
+</footer>
+
+</body>
+</html>

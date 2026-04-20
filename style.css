@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #cfcfcf;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    align-items: center;
+    background-color: #cfcfcf;
+}
+
+.logo img {
+    width: 200px;
+    padding: 10px;
+}
+
+.header-image img {
+    width: 670%;
+    height: 150px;
+    object-fit: cover;
+        border-radius: 30px;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    background-color: #eee;
+    padding: 15px 40px;
+    border-radius: 30px;
+    gap: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+nav a:hover {
+    color: #caa35a;
+}
+
+/* MAIN CONTENT */
+main {
+    display: flex;
+    justify-content: space-around;
+    margin: 40px;
+}
+
+.box {
+    width: 30%;
+    background: linear-gradient(to right, #111, #222);
+    color: white;
+    padding: 30px;
+    border-radius: 40px;
+}
+
+.box ul {
+    margin-top: 10px;
+}
+
+.box li {
+    margin: 8px 0;
+}
+
+
+
+/* Boka Sida */
+
+.booking-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to right, #111, #222);
+    color: white;
+    margin: 40px;
+    padding: 50px;
+    border-radius: 60px;
+    gap: 50px;
+}
+
+/* FORMULÄR boka */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form input {
+    width: 180px;
+    padding: 8px;
+    border: none;
+    background-color: #ddd;
+}
+textarea {
+    padding: 8px;
+    border: none;
+    background-color: #ddd;
+    resize: none;
+}
+
+/* DATUMBOX */
+.date-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.date-box input {
+    padding: 10px;
+    background-color: #ddd;
+    border: none;
+}
+
+
+/* RUMBILD */
+.room-image img {
+    width: 400px;
+    border-radius: 5px;
+}
+
+/* INFORMATIONSTEXT */
+.info-text {
+    max-width: 220px;
+    font-size: 18px;
+}
+
+/* Skicka knapp */
+button {
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    background-color: #caa35a;
+    color: white;
+    font-size: 16px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a8843f;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background-color: #eee;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 20px;
+}
